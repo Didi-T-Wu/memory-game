@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game!</title>
+  <link rel="stylesheet" href="memory-game.css" />
+</head>
+
+<body>
+  <div class='container'>
+    <h1 class="hithere font-orange-blue">Memory Game</h1>
+    <div class="score-and-btn-container">
+      <div class="btn-container" id="btn-container">
+        <button id="start" class="btn btn-orange-blue">START THE GAME</button>
+      </div>
+      <div class="score-container" id='score-container'>
+        <p id='score' class="font-orange-blue score-3rem hidden"></p>
+      </div>
+    </div>
+    <div id="game"></div>
+    <div id='last-score' class="font-orange-blue last-score"></div>
+    <div id='mark' class="font-orange-blue"></div>
+  </div>
+  <script src="main.js"></script>
+</body>
+
+</html>

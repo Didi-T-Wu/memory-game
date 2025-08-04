@@ -1,0 +1,193 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+:root {
+  --card-size: 150px;;
+
+}
+
+.container{
+   max-width:60%;
+   margin:0 auto;
+   text-align: center;
+   height:100vh;
+
+}
+
+h1{
+  font-size: 4rem;
+}
+
+.score-and-btn-container{
+  max-width:600px;
+  margin-left:auto;
+  margin-right:auto;
+  display:grid;
+  grid-template-columns: repeat(4,1fr) ;
+  margin-bottom: 2rem;
+  align-items: center;
+
+}
+
+.button-container{
+  grid-column: 2/3;
+}
+
+.score-container{
+  font-size:2rem;
+  grid-column: 3/5;
+}
+
+.btn{
+  cursor: pointer;
+  border: none;
+  margin-left: 5px;
+  margin-right: 5px;
+  padding:2px;
+  width:10rem
+}
+
+.btn-orange-blue{
+	background: linear-gradient(145deg, #f08604, #53bcc1);
+	box-shadow: 6px 6px 10px #cfcdc4, -6px -6px 10px #ffffff;
+	font-family: "Rubik", sans-serif;
+	font-weight:600;
+  transition-duration: 0.2s;
+  border-radius: 2rem;
+  padding:1rem;
+  color:#0f0d0d
+}
+
+.btn-orange-blue:hover{
+	background: linear-gradient(145deg, #53bcc1, #f08604);
+  transform: translateY(-0.3rem);
+  transform: translateY(0.8rem);
+}
+
+.font-orange-blue{
+  background: -webkit-linear-gradient(145deg, #f08604, #53bcc1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#game{
+  display:grid;
+  grid-template-columns: repeat(4, var(--card-size));
+  grid-gap:2rem;
+  justify-content: center;
+}
+
+.flip-card {
+  background-color: transparent;
+  width: var(--card-size);
+  height: var(--card-size);
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+
+.card-face-up {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  color: white;
+  transform: rotateY(180deg);
+}
+
+.image{
+   width:100%;
+   object-fit: cover;
+   max-height: 100%;
+}
+
+.last-score{
+  font-size: 3rem;
+  margin-top: 2rem;
+}
+
+#mark{
+  margin-top:2rem;
+  font-size: 4rem;
+}
+
+.red-border{
+  border:5px solid rgb(221, 52, 6);
+}
+
+.fade-in { animation: fadeIn 3s; }
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.fade-out { animation: fadeOut 2s; }
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.hithere {
+  animation: hithere 3s ease infinite;
+}
+@keyframes hithere {
+  30% { transform: scale(1.2); }
+  40%, 60% { transform: rotate(-5deg) scale(1.2); }
+  50% { transform: rotate(5deg) scale(1.2); }
+  70% { transform: rotate(0deg) scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.shake {
+  animation: shake 0.5s infinite;
+}
+@keyframes shake {
+	0%, 100% {transform: translateX(0);}
+	10%, 30%, 50%, 70%, 90% {transform: translateX(-10px);}
+	20%, 40%, 60%, 80% {transform: translateX(10px);}
+}
+
+
+
+.bounce-out {
+  animation: bounce-out 1s ease ;
+}
+@keyframes bounce-out {
+  0% { transform: scale(1); }
+  25% { transform: scale(.95); }
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(.3);
+  }
+}
+
